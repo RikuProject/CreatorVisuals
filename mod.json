@@ -1,0 +1,37 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"android": "2.2091"
+	},
+	"id": "davlik.creatorvisuals",
+	"name": "CreatorVisuals",
+	"version": "v1.0.0",
+	"developer": "Davlik",
+	"description": "Handy editor tools and visual improvements for playtesting.",
+	"settings": {
+		"unlimited-zoom": {
+			"type": "bool",
+			"name": "Extended Editor Zoom",
+			"description": "Lets the editor camera zoom further in and out.",
+			"default": true
+		},
+		"no-object-limit": {
+			"type": "bool",
+			"name": "Remove Object Limit",
+			"description": "Allows placing more objects than the default limit.",
+			"default": true
+		},
+		"accurate-percentage": {
+			"type": "bool",
+			"name": "Accurate Percentage (0.00%)",
+			"description": "Shows two decimal places on the progress bar.",
+			"default": true
+		},
+		"hide-playtest-ui": {
+			"type": "bool",
+			"name": "Hide Playtest UI",
+			"description": "Hides on-screen buttons while testing a level.",
+			"default": false
+		}
+	}
+}
